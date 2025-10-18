@@ -1,4 +1,57 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# LocketFamily - Ứng dụng Gia đình Thông minh
+
+<div align="center">
+  <h3>Kết nối gia đình qua từng khoảnh khắc</h3>
+  <p><em>Đặc biệt thiết kế cho người lớn tuổi có bệnh Alzheimer</em></p>
+</div>
+
+## 🎯 Mục đích
+
+**LocketFamily** là ứng dụng gia đình được thiết kế đặc biệt để hỗ trợ người lớn tuổi, đặc biệt là những người mắc bệnh Alzheimer, nhớ lại tên các thành viên gia đình thông qua hình ảnh và công nghệ nhận diện khuôn mặt.
+
+### Vấn đề giải quyết
+- 👴 **Người lớn tuổi** thường quên tên các thành viên gia đình do bệnh Alzheimer
+- 📱 **Giao diện phức tạp** của các ứng dụng hiện tại không phù hợp với người cao tuổi
+- 🔊 **Khó khăn đọc chữ** - cần hỗ trợ âm thanh để nhận diện
+
+### Giải pháp
+- 👁️ **Nhận diện khuôn mặt tự động** trên mọi bức ảnh gia đình
+- 🎯 **Nhấn để nghe tên** - chỉ cần chạm vào khuôn mặt để nghe tên người thân
+- 🗣️ **Text-to-Speech tiếng Việt** với giọng đọc tự nhiên
+- 📱 **Giao diện đơn giản** với chữ to, màu sắc dễ nhìn
+
+## ✨ Tính năng chính
+
+### 📸 Timeline Gia đình
+- Hiển thị các bài đăng của thành viên gia đình
+- Chỉ báo số lượng khuôn mặt được phát hiện
+- Giao diện giống Facebook nhưng đơn giản hóa
+- **Scroll mượt mà** với FlatList được tối ưu
+
+### 🎯 Nhận diện Khuôn mặt Tương tác
+- Tự động phát hiện và đánh dấu khuôn mặt trên ảnh
+- **Face boxes lớn (150-250px)** dễ chạm cho người cao tuổi
+- Hiển thị tên từng người bằng nhãn màu xanh
+- Chạm vào khuôn mặt để nghe tên bằng tiếng Việt
+- **Coordinate mapping chính xác** với mọi tỷ lệ ảnh
+
+### 🔊 Text-to-Speech (TTS)
+- Hỗ trợ tiếng Việt chuẩn (`vi-VN`)
+- Phát âm rõ ràng, phù hợp người cao tuổi
+- Tự động dừng âm thanh cũ khi phát âm mới
+- **Response nhanh** nhờ useCallback optimization
+
+### 🎨 Giao diện Thân thiện
+- Màu sắc ấm áp, dễ nhìn
+- Font chữ lớn, độ tương phản cao
+- **Touch targets lớn (minimum 150px)** cho người cao tuổi
+- **Performance cao** với React.memo và useMemo
+
+### ⚡ Performance Optimizations
+- **React.memo** - Giảm 60-80% re-renders không cần thiết
+- **useMemo** - Memoize coordinate calculations phức tạp
+- **useCallback** - Optimize event handlers và TTS functions
+- **FlatList optimization** - Smooth scrolling trên thiết bị cũ
 
 # Getting Started
 

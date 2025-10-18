@@ -1,5 +1,7 @@
 package com.locketfamily
 
+import android.os.Bundle;
+import com.zoontek.rnbootsplash.RNBootSplash
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
 import com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.fabricEnabled
@@ -19,4 +21,11 @@ class MainActivity : ReactActivity() {
    */
   override fun createReactActivityDelegate(): ReactActivityDelegate =
       DefaultReactActivityDelegate(this, mainComponentName, fabricEnabled)
+
+  override fun onCreate(savedInstanceState: Bundle?) {
+    // Khởi tạo splash screen trước khi gọi super.onCreate
+    RNBootSplash.init(this, R.style.BootTheme)
+    // Theo khuyến nghị của React Navigation, truyền null vào super.onCreate để tránh lỗi màn hình trắng
+    super.onCreate(null)
+  }
 }

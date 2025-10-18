@@ -11,6 +11,20 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		DFD7D2C2DF474384984D9CF6 /* BootSplash.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C18734B0CA3C450E842452CC /* BootSplash.storyboard */; };
+		708E6A5B954940BDA12A17A1 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0257C12941564A3D8D478058 /* Colors.xcassets */; };
+		3AB8E6BEB31C47E3B8562867 /* OpenSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7B314B4D622D4CA9A7621C38 /* OpenSans-Bold.ttf */; };
+		49ECA9A111974731A098CC70 /* OpenSans-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 535A156DC10744BDA2A2D9EE /* OpenSans-BoldItalic.ttf */; };
+		253D0E284DA4401D93FFE34D /* OpenSans-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 35248B30EB634D059759D2A6 /* OpenSans-ExtraBold.ttf */; };
+		26C2131A439E47008E02DECB /* OpenSans-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6158D39FE1464C22A6DACAF3 /* OpenSans-ExtraBoldItalic.ttf */; };
+		F0F6E1FBDC204379AF319247 /* OpenSans-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 095CD3F242884825B28F844F /* OpenSans-Italic.ttf */; };
+		EB2B3E62BEF94F0B9B175269 /* OpenSans-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ACAC65E3FE5A4A90AAAE6291 /* OpenSans-Light.ttf */; };
+		202BF0B75483405A9F286061 /* OpenSans-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = AB0922607BDE4DB0A6E63E5E /* OpenSans-LightItalic.ttf */; };
+		B544643B88B64A9D9338045C /* OpenSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FFD12F9624534BAE9146C253 /* OpenSans-Medium.ttf */; };
+		6E3EA0F72D794A0D970AB9E5 /* OpenSans-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2A7E682142E64FD3B99B9EA3 /* OpenSans-MediumItalic.ttf */; };
+		7F7E757877E84245A7802E10 /* OpenSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CF1A81292119410FA85F07B4 /* OpenSans-Regular.ttf */; };
+		FB2A4E82EA0A4EFBA1221889 /* OpenSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0D57479428644D979C1CE0CE /* OpenSans-SemiBold.ttf */; };
+		8F7C24C1A2F84F75B6F1C4B1 /* OpenSans-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C68E5C21558F41D2AA5C5AFE /* OpenSans-SemiBoldItalic.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +38,20 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = LocketFamily/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LocketFamily/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		C18734B0CA3C450E842452CC /* BootSplash.storyboard */ = {isa = PBXFileReference; name = "BootSplash.storyboard"; path = "LocketFamily/BootSplash.storyboard"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0257C12941564A3D8D478058 /* Colors.xcassets */ = {isa = PBXFileReference; name = "Colors.xcassets"; path = "LocketFamily/Colors.xcassets"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = folder.assetcatalog; explicitFileType = undefined; includeInIndex = 0; };
+		7B314B4D622D4CA9A7621C38 /* OpenSans-Bold.ttf */ = {isa = PBXFileReference; name = "OpenSans-Bold.ttf"; path = "../src/assets/fonts/OpenSans/OpenSans-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		535A156DC10744BDA2A2D9EE /* OpenSans-BoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans-BoldItalic.ttf"; path = "../src/assets/fonts/OpenSans/OpenSans-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		35248B30EB634D059759D2A6 /* OpenSans-ExtraBold.ttf */ = {isa = PBXFileReference; name = "OpenSans-ExtraBold.ttf"; path = "../src/assets/fonts/OpenSans/OpenSans-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6158D39FE1464C22A6DACAF3 /* OpenSans-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans-ExtraBoldItalic.ttf"; path = "../src/assets/fonts/OpenSans/OpenSans-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		095CD3F242884825B28F844F /* OpenSans-Italic.ttf */ = {isa = PBXFileReference; name = "OpenSans-Italic.ttf"; path = "../src/assets/fonts/OpenSans/OpenSans-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		ACAC65E3FE5A4A90AAAE6291 /* OpenSans-Light.ttf */ = {isa = PBXFileReference; name = "OpenSans-Light.ttf"; path = "../src/assets/fonts/OpenSans/OpenSans-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		AB0922607BDE4DB0A6E63E5E /* OpenSans-LightItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans-LightItalic.ttf"; path = "../src/assets/fonts/OpenSans/OpenSans-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		FFD12F9624534BAE9146C253 /* OpenSans-Medium.ttf */ = {isa = PBXFileReference; name = "OpenSans-Medium.ttf"; path = "../src/assets/fonts/OpenSans/OpenSans-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2A7E682142E64FD3B99B9EA3 /* OpenSans-MediumItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans-MediumItalic.ttf"; path = "../src/assets/fonts/OpenSans/OpenSans-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CF1A81292119410FA85F07B4 /* OpenSans-Regular.ttf */ = {isa = PBXFileReference; name = "OpenSans-Regular.ttf"; path = "../src/assets/fonts/OpenSans/OpenSans-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0D57479428644D979C1CE0CE /* OpenSans-SemiBold.ttf */ = {isa = PBXFileReference; name = "OpenSans-SemiBold.ttf"; path = "../src/assets/fonts/OpenSans/OpenSans-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C68E5C21558F41D2AA5C5AFE /* OpenSans-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "OpenSans-SemiBoldItalic.ttf"; path = "../src/assets/fonts/OpenSans/OpenSans-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -46,6 +74,8 @@
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+				C18734B0CA3C450E842452CC /* BootSplash.storyboard */,
+				0257C12941564A3D8D478058 /* Colors.xcassets */,
 			);
 			name = LocketFamily;
 			sourceTree = "<group>";
@@ -74,6 +104,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				0411CA7D3A724E15AF022862 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +127,26 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		0411CA7D3A724E15AF022862 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				7B314B4D622D4CA9A7621C38 /* OpenSans-Bold.ttf */,
+				535A156DC10744BDA2A2D9EE /* OpenSans-BoldItalic.ttf */,
+				35248B30EB634D059759D2A6 /* OpenSans-ExtraBold.ttf */,
+				6158D39FE1464C22A6DACAF3 /* OpenSans-ExtraBoldItalic.ttf */,
+				095CD3F242884825B28F844F /* OpenSans-Italic.ttf */,
+				ACAC65E3FE5A4A90AAAE6291 /* OpenSans-Light.ttf */,
+				AB0922607BDE4DB0A6E63E5E /* OpenSans-LightItalic.ttf */,
+				FFD12F9624534BAE9146C253 /* OpenSans-Medium.ttf */,
+				2A7E682142E64FD3B99B9EA3 /* OpenSans-MediumItalic.ttf */,
+				CF1A81292119410FA85F07B4 /* OpenSans-Regular.ttf */,
+				0D57479428644D979C1CE0CE /* OpenSans-SemiBold.ttf */,
+				C68E5C21558F41D2AA5C5AFE /* OpenSans-SemiBoldItalic.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +210,20 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				DFD7D2C2DF474384984D9CF6 /* BootSplash.storyboard in Resources */,
+				708E6A5B954940BDA12A17A1 /* Colors.xcassets in Resources */,
+				3AB8E6BEB31C47E3B8562867 /* OpenSans-Bold.ttf in Resources */,
+				49ECA9A111974731A098CC70 /* OpenSans-BoldItalic.ttf in Resources */,
+				253D0E284DA4401D93FFE34D /* OpenSans-ExtraBold.ttf in Resources */,
+				26C2131A439E47008E02DECB /* OpenSans-ExtraBoldItalic.ttf in Resources */,
+				F0F6E1FBDC204379AF319247 /* OpenSans-Italic.ttf in Resources */,
+				EB2B3E62BEF94F0B9B175269 /* OpenSans-Light.ttf in Resources */,
+				202BF0B75483405A9F286061 /* OpenSans-LightItalic.ttf in Resources */,
+				B544643B88B64A9D9338045C /* OpenSans-Medium.ttf in Resources */,
+				6E3EA0F72D794A0D970AB9E5 /* OpenSans-MediumItalic.ttf in Resources */,
+				7F7E757877E84245A7802E10 /* OpenSans-Regular.ttf in Resources */,
+				FB2A4E82EA0A4EFBA1221889 /* OpenSans-SemiBold.ttf in Resources */,
+				8F7C24C1A2F84F75B6F1C4B1 /* OpenSans-SemiBoldItalic.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
